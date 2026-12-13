@@ -1,6 +1,6 @@
 # JetBrains
 
-## Introducción
+### Introducción
 
 Durante un incidente de seguridad reciente, un atacante aprovechó con éxito una vulnerabilidad en nuestro servidor web, lo que le permitió subir webshells y obtener el control total del sistema. El atacante utilizó el servidor web comprometido como punto de partida para llevar a cabo otras actividades maliciosas, incluida la manipulación de datos.
 
