@@ -8,7 +8,7 @@ Aquí voy recopilando mis proyectos y experimentos mientras sigo aprendiendo.
 
 Tengo experiencia con diversas herramientas y frameworks, las cuales utilizo en los proyectos incluidos en este repositorio, entre ellas:
 
-Nmap, Gobuster, Dirb, DirBuster, Hydra, John the Ripper, GTFOBins, Burp Suite, Metasploit, enum4linux, WhatWeb, WPScan, smbclient, smbmap, rpcclient, SQLmap, Steghide, StegSeek, Wireshark, Wazuh, Splunk, Suricata y varias otras herramientas y frameworks.
+Nmap, Gobuster, Dirb, DirBuster, Hydra, John the Ripper, GTFOBins, Burp Suite, Metasploit, enum4linux, WhatWeb, WPScan, smbclient, smbmap, rpcclient, SQLmap, Steghide, StegSeek, Wireshark, Wazuh, Splunk, Suricata, pfSense y varias otras herramientas y frameworks.
 
 
 ## 🧩 Laboratorios de ciberseguridad y CTFs
