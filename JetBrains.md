@@ -9,7 +9,7 @@ Como parte de la investigación, se te proporciona una captura de paquetes (PCAP
 ---
 
 **Q1 Identificar la dirección IP del atacante ayuda a localizar el origen y a impedir nuevos ataques. ¿Cuál es la dirección IP del atacante?**<br><br>
-Se utiliza el filtro **http.request.method == POST** para buscar paquetes que hayan podido subir una webshell al servidor y se encuentra que el equipo con IP 23.158.56.196 ha realizado una petición a **admin/pluginUpload.html** lo que sugiere que se ha subido un archivo malicioso como si fuera un plugin al servidor<br>
+Se utiliza el filtro **http.request.method == POST** para buscar paquetes que hayan podido subir una webshell al servidor y se encuentra que el equipo con IP 23.158.56.196 ha realizado una petición a **admin/pluginUpload.html** lo que sugiere que se ha subido un archivo malicioso como si fuera un plugin al servidor, por ello, se identifica esta dirección IP como origen de la actividad sospechosa.<br>
 <img width="1185" height="511" alt="Captura de pantalla 2026-12-13 123625" src="https://github.com/user-attachments/assets/2af5c968-cb60-4dbf-bbe8-f979209bd24c" /><br>
 
 **Q2 Para detectar posibles aprovechamientos de vulnerabilidades, ¿qué versión de nuestro servicio de servidor web se está ejecutando?**<br><br>
