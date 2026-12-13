@@ -1,5 +1,11 @@
 # JetBrains
 
+## Introducción
+
+Durante un incidente de seguridad reciente, un atacante aprovechó con éxito una vulnerabilidad en nuestro servidor web, lo que le permitió subir webshells y obtener el control total del sistema. El atacante utilizó el servidor web comprometido como punto de partida para llevar a cabo otras actividades maliciosas, incluida la manipulación de datos.
+
+Como parte de la investigación, se te proporciona una captura de paquetes (PCAP) del tráfico de red durante el ataque para reconstruir la cronología del mismo e identificar los métodos utilizados por el atacante. El objetivo es determinar el punto de entrada inicial, las herramientas y técnicas del atacante, y el alcance de la intrusión.<br>
+
 **Q1 Identificar la dirección IP del atacante ayuda a localizar el origen y a impedir nuevos ataques. ¿Cuál es la dirección IP del atacante?**<br><br>
 Se utiliza el filtro **http.request.method == POST** para buscar paquetes que hayan podido subir una webshell al servidor y se encuentra que el equipo con IP 23.158.56.196 ha realizado una petición a **admin/pluginUpload.html** lo que sugiere que se ha subido un archivo malicioso como si fuera un plugin al servidor<br>
 <img width="1185" height="511" alt="Captura de pantalla 2026-12-13 123625" src="https://github.com/user-attachments/assets/2af5c968-cb60-4dbf-bbe8-f979209bd24c" /><br>
